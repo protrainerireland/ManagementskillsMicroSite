@@ -1,7 +1,6 @@
 ---
 layout: homepage_layout
-title: Report Writing Training Courses | Dublin Cork Limerick Ireland
-page:
-    type: home
+title: Management Skills Training Courses | Dublin Cork Limerick Ireland
+pageType: home
 ---
 

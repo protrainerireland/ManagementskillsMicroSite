@@ -1,51 +1,60 @@
 {
-    "sections":[
+    "sections": [
         {
             "id": "top",
-            "link": "/#top", 
-            "text": "Home",  
+            "link": "/",
+            "text": "Home",
             "type": "placeholder"
-        }, 
-        {
-            "id": "banner", 
-            "link": "no", 
-            "type": "banner", 
-            "title": "Management Skills Training Courses Ireland", 
-            "subtitle": "Contact us for all your Management Skills training requirements", 
-            "background": "img/ground@-min.png",
-            "image": "svg/undraw_co_workers_re1i6i.svg"
         },
         {
-            "id": "keywordtext",
-            "link": "/#keywordtext", 
-            "text": "About", 
-            "title": "About", 
-            "type": "keywordtext",
-            "image": "/svg/Code Version Control.svg", 
-            "imagePosition": "right",
-            "content":{
-                "title": "Writing concisely and clearly takes time...",
-                "text":[
-                    "The world is changing faster than ever before. Tomorrow's challenges are simply not the same as today's challenges. With the right management skills training, you'll be ready to face tomorrow's uncertainty with confidence as you move into positions of higher responsibility.Management skills training will help you increase your knowledge and awareness of current business situations and economic conditions and prepare you for higher responsibility by sharpening not just your management skills but also your leadership skills."
-                ] 
+            "id": "banner",
+            "link": "no",
+            "type": "banner",
+            "title": "Management Skills Training Courses Ireland",
+            "subtitle": "Practical, instructor-led training in-person at our Dublin, Cork and Limerick offices, at your premises nationwide or live online. Lead your team with confidence, from your first management role to decision making, performance reviews and managing change.",
+            "illustration": {
+                "src": "/img/undraw-build-a-team.svg?v=1",
+                "width": 960,
+                "height": 830
             }
         },
         {
-            "id": "summary",
-            "link": "/#summary", 
-            "text": "Why Attend?", 
-            "title": "Why Attend?", 
-            "type": "keywordtext",
-            "image": "", 
-            "imagePosition": "right",
-            "imageWidth": 300, 
-            "content":{
-                "title": "What to expect from one of our Management Skills courses?",
-                "text":[
-                    "Our focused <a href = /courses >training courses</a> help participants to consolidate learning through projects that are directly related to their roles, bringing immediate value to the participant and their organisation.",
-                    "Our Management Skills customised programmes are designed to give new managers the skills and confidence to take the next step forward in their organisation and to offer more experienced managers a refresher or an upskilling opportunity on specific subjects."
-                ]    
+            "id": "about",
+            "link": "/#about",
+            "text": "About",
+            "title": "About our management skills courses",
+            "type": "text",
+            "content": [
+                "The way we manage is changing faster than ever, and tomorrow's challenges are not the same as today's. Good management skills help you set clear direction, make sound decisions, get the best from your team and handle change with confidence as you take on more responsibility.",
+                "Our instructor-led <a href=/courses/>courses</a> suit new managers taking the next step and experienced managers looking for a refresher. They cover moving into a management role, team building, time and meeting management, decision making, performance reviews and leading change. You learn by doing, working on examples drawn from your own role so the learning brings immediate value to you and your organisation."
+            ],
+            "illustration": {
+                "src": "/img/undraw-business-decisions.svg?v=1",
+                "width": 960,
+                "height": 635
             }
-        } 
-    ] 
+        },
+        {
+            "id": "testimonials",
+            "link": "/#testimonials",
+            "type": "quotes",
+            "title": "What our attendees say",
+            "content": {
+                "quotes": []
+            },
+            "text": "Testimonials"
+        },
+        {
+            "id": "get-started",
+            "link": "no",
+            "type": "cta",
+            "title": "Find the right management skills course for you",
+            "content": "From one-day courses on time management, decision making and performance reviews to in-depth programmes for new and experienced managers. See what each course covers, then book a date in Dublin, Cork or live online.",
+            "actions": [
+                { "text": "Browse courses", "link": "/courses/" },
+                { "text": "See course dates", "link": "/schedule/" }
+            ],
+            "note": "Training a team? We can run any course at your premises or online, on dates that suit you. <a href=\"#contact\">Contact us</a>"
+        }
+    ]
 }
